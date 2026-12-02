@@ -1,11 +1,11 @@
 import tkinter as tk
 import mysql.connector
 
-# faz conexão mysql mas com o dbeaver proprio para lunux 
+# faz conexão mysql mas com o dbeaver proprio para lunux.
 conexao = mysql.connector.connect(
     host="localhost",
     user="root",
-    # password="",  # senha removida antes de publicar no GitHub
+    # password="",  # senha removida antes de publicar no GitHub por seguraça 
     database="bdconsultas",
 )
 cursor = conexao.cursor()
