@@ -1,7 +1,7 @@
 import tkinter as tk
 import mysql.connector
 
-
+# faz conexão mysql mas com o dbeaver proprio para lunux 
 conexao = mysql.connector.connect(
     host="localhost",
     user="root",
