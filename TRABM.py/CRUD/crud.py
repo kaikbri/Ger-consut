@@ -1,11 +1,11 @@
 import tkinter as tk
 import mysql.connector
 
-# se o mysql estiver parado, o erro estoura aqui
+# faz conexão com mysql local 
 conexao = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="Trusov9808.",
+    password="", # senha removida por segurança 
     database="bdconsultas",
     charset="utf8mb4",
 )
